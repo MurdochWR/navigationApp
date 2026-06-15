@@ -1,0 +1,12 @@
+<resources>
+    <color name="dash_background">#101214</color>
+    <color name="dash_surface">#1B2024</color>
+    <color name="dash_surface_alt">#222A2F</color>
+    <color name="dash_text">#F7FAFC</color>
+    <color name="dash_muted">#AEB8C2</color>
+    <color name="dash_green">#4FD18B</color>
+    <color name="dash_red">#F45D5D</color>
+    <color name="dash_yellow">#FFD166</color>
+    <color name="dash_blue">#4EA3F1</color>
+    <color name="dash_border">#38424A</color>
+</resources>
